@@ -1,0 +1,14 @@
+E:\Visual code\bai2\bai2\bin\Debug\net10.0\bai2.exe
+E:\Visual code\bai2\bai2\bin\Debug\net10.0\bai2.deps.json
+E:\Visual code\bai2\bai2\bin\Debug\net10.0\bai2.runtimeconfig.json
+E:\Visual code\bai2\bai2\bin\Debug\net10.0\bai2.dll
+E:\Visual code\bai2\bai2\bin\Debug\net10.0\bai2.pdb
+E:\Visual code\bai2\bai2\obj\Debug\net10.0\bai2.GeneratedMSBuildEditorConfig.editorconfig
+E:\Visual code\bai2\bai2\obj\Debug\net10.0\bai2.AssemblyInfoInputs.cache
+E:\Visual code\bai2\bai2\obj\Debug\net10.0\bai2.AssemblyInfo.cs
+E:\Visual code\bai2\bai2\obj\Debug\net10.0\bai2.csproj.CoreCompileInputs.cache
+E:\Visual code\bai2\bai2\obj\Debug\net10.0\bai2.dll
+E:\Visual code\bai2\bai2\obj\Debug\net10.0\refint\bai2.dll
+E:\Visual code\bai2\bai2\obj\Debug\net10.0\bai2.pdb
+E:\Visual code\bai2\bai2\obj\Debug\net10.0\bai2.genruntimeconfig.cache
+E:\Visual code\bai2\bai2\obj\Debug\net10.0\ref\bai2.dll
